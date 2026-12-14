@@ -75,6 +75,23 @@ Northside Veterinary Clinic and all its data are fictional. The tools work on a 
 
 ---
 
+<!-- serie:inicio -->
+## The series
+
+This book belongs to the **LLM Applications** track of the **AI in Practice** series. Each book can be read on its own, but this is the recommended order, from the first program with a language model to teams of agents.
+
+| No. | Book | Code | Amazon |
+|---|---|---|---|
+| 5 | Building Applications with Language Models | [llm-engineering](https://github.com/HernanDiaz/llm-engineering/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HMX9N1KQ) · [Kindle](https://www.amazon.com/dp/B0HMX44VJ4) |
+| 6 | **Tools, MCP and Skills** (this book) | [ai-tools-mcp-skills](https://github.com/HernanDiaz/ai-tools-mcp-skills/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HPDSVBL3) · [Kindle](https://www.amazon.com/dp/B0GX32NW6F) |
+| 7 | Agents I: Foundations | [ai-agents-foundations](https://github.com/HernanDiaz/ai-agents-foundations/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HNHQY37X) · [Kindle](https://www.amazon.com/dp/B0HNHGF8PV) |
+| 8 | Agents II: Working with Agents on Real Projects | [ai-agents-real-projects](https://github.com/HernanDiaz/ai-agents-real-projects/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HR182MD5) · [Kindle](https://www.amazon.com/dp/B0HR1BF9CG) |
+| 9 | Multi-Agent Systems | [multi-agent-systems](https://github.com/HernanDiaz/multi-agent-systems/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HVR6QFXN) · [Kindle](https://www.amazon.com/dp/B0HVQZ46SJ) |
+
+---
+
+<!-- serie:fin -->
+
 ## License
 
 This material is distributed under the [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) license: it can be used and adapted for teaching and study, crediting the author, but not for commercial purposes. The models used by the notebooks have their own licenses: Qwen3 (Apache 2.0) and multilingual-e5-small (MIT). The MCP SDK for Python is distributed under the MIT license.
